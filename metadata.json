@@ -1,0 +1,6 @@
+{
+  "name": "LingoAI",
+  "description": "Estudos de inglês com timeline diária, exercícios de gramática, lições de comprehensible input, progresso mensal e conversação real guiada por Inteligência Artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

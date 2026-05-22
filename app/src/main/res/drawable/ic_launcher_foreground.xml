@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background shadow layer for organic depth -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0" />
+
+    <!-- Chat Bubble 1 (Representing student / input) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,32h32c4.4,0 8,3.6 8,8v18c0,4.4 -3.6,8 -8,8h-18l-10,10v-10h-4c-4.4,0 -8,-3.6 -8,-8v-18c0,-4.4 3.6,-8 8,-8z" />
+
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M40,50l4,-12h4l-4,12z" /> <!-- Illustrating sleek accent stripes -->
+
+    <!-- Chat Bubble 2 (Representing active AI reply partner) -->
+    <path
+        android:fillColor="#009688"
+        android:pathData="M48,42h28c3.3,0 6,2.7 6,6v14c0,3.3 -2.7,6 -6,6h-14l-8,8v-8h-6c-3.3,0 -6,-2.7 -6,-6v-14c0,-3.3 2.7,-6 6,-6z" />
+
+    <!-- Overlaid microphone / waves shape strictly inside 66dp safe zone (represented in viewport center and styled nicely) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,48c-1.1,0 -2,0.9 -2,2s0.9,2 2,2s2,-0.9 2,-2s-0.9,-2 -2,-2z M62,56c-1.1,0 -2,0.9 -2,2s0.9,2 2,2s2,-0.9 2,-2s-0.9,-2 -2,-2z M70,52c-1.1,0 -2,0.9 -2,2s0.9,2 2,2s2,-0.9 2,-2s-0.9,-2 -2,-2z" />
+
+</vector>
